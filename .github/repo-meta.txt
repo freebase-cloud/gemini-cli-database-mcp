@@ -1,0 +1,20 @@
+# GitHub repo metadata for freebase-cloud/gemini-cli-database-mcp
+
+DESCRIPTION (About field / Google title tag):
+Gemini CLI database MCP — connect Google Gemini CLI to a free cloud database over streamable HTTP
+
+HOMEPAGE:
+https://freebase.cloud
+
+TOPICS (11):
+gemini
+gemini-cli
+google
+mcp
+mcp-server
+database
+free-database
+postgres
+mongodb
+ai-agent
+model-context-protocol

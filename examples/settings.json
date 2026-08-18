@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sky": {
+      "httpUrl": "https://freebase.cloud/api/mcp/YOUR_TOKEN",
+      "timeout": 5000
+    }
+  }
+}
